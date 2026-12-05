@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "context7",
+  "version": "1.0.0",
+  "description": "Context7 remote MCP server for up-to-date library documentation and code examples, with a skill for resolving a library and querying its docs.",
+  "author": {
+    "name": "athlete1",
+    "url": "https://github.com/athlete1"
+  },
+  "homepage": "https://github.com/athlete1/rakazo-plugins/tree/main/context7",
+  "repository": "https://github.com/athlete1/rakazo-plugins",
+  "license": "MIT",
+  "keywords": ["context7", "docs", "libraries", "sdk"]
+}
