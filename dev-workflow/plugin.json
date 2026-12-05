@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "dev-workflow",
+  "version": "1.0.0",
+  "description": "Skills for coding briefs, pull request descriptions, architecture decision records, .NET code review, and docs-as-code for a platform documentation repo.",
+  "author": {
+    "name": "athlete1",
+    "url": "https://github.com/athlete1"
+  },
+  "homepage": "https://github.com/athlete1/rakazo-plugins/tree/main/dev-workflow",
+  "repository": "https://github.com/athlete1/rakazo-plugins",
+  "license": "MIT",
+  "keywords": ["workflow", "dotnet", "adr", "code-review", "documentation"]
+}
