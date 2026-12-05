@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "iac-review",
+  "version": "1.0.0",
+  "description": "Skills for reviewing Bicep and Terraform pull requests, applying Azure naming and tagging conventions, and deploying only after what-if or plan review and approval.",
+  "author": {
+    "name": "athlete1",
+    "url": "https://github.com/athlete1"
+  },
+  "homepage": "https://github.com/athlete1/rakazo-plugins/tree/main/iac-review",
+  "repository": "https://github.com/athlete1/rakazo-plugins",
+  "license": "MIT",
+  "keywords": ["bicep", "terraform", "iac", "azure", "naming", "deploy"]
+}
