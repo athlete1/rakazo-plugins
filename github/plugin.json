@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "github",
+  "version": "1.0.0",
+  "description": "GitHub official remote MCP server plus skills for pull request review, issue triage, Actions failures, repository digests, and release notes.",
+  "author": {
+    "name": "athlete1",
+    "url": "https://github.com/athlete1"
+  },
+  "homepage": "https://github.com/athlete1/rakazo-plugins/tree/main/github",
+  "repository": "https://github.com/athlete1/rakazo-plugins",
+  "license": "MIT",
+  "keywords": ["github", "pull-requests", "issues", "actions", "ci", "releases"]
+}
