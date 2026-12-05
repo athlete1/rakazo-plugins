@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "teams",
+  "version": "1.0.0",
+  "description": "Skills for Microsoft Teams digests, finding decisions, draft-only posts, and turning threads into work items. Add the Teams or Work IQ MCP server yourself; this plugin has no mcp.json because the hosted URL includes a tenant ID.",
+  "author": {
+    "name": "athlete1",
+    "url": "https://github.com/athlete1"
+  },
+  "homepage": "https://github.com/athlete1/rakazo-plugins/tree/main/teams",
+  "repository": "https://github.com/athlete1/rakazo-plugins",
+  "license": "MIT",
+  "keywords": ["teams", "microsoft-365", "work-iq", "chat", "digest"]
+}
