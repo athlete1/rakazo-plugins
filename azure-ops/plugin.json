@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "azure-ops",
+  "version": "1.0.0",
+  "description": "Skills for Azure cost summaries, resource health, orphaned-resource reports, incident runbooks, and Key Vault expiry metadata using a connected Azure MCP Server.",
+  "author": {
+    "name": "athlete1",
+    "url": "https://github.com/athlete1"
+  },
+  "homepage": "https://github.com/athlete1/rakazo-plugins/tree/main/azure-ops",
+  "repository": "https://github.com/athlete1/rakazo-plugins",
+  "license": "MIT",
+  "keywords": ["azure", "cost", "health", "key-vault", "runbook", "operations"]
+}
