@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "microsoft-learn",
+  "version": "1.0.0",
+  "description": "Microsoft Learn documentation MCP server plus skills for cited official answers and code samples.",
+  "author": {
+    "name": "athlete1",
+    "url": "https://github.com/athlete1"
+  },
+  "homepage": "https://github.com/athlete1/rakazo-plugins/tree/main/microsoft-learn",
+  "repository": "https://github.com/athlete1/rakazo-plugins",
+  "license": "MIT",
+  "keywords": ["microsoft-learn", "dotnet", "azure", "docs", "samples"]
+}
